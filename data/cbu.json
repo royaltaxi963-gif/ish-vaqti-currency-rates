@@ -2,32 +2,32 @@
   "schema_version": 1,
   "source": "Central Bank of Uzbekistan",
   "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
-  "checked_at": "2026-11-30T14:54:45+00:00",
+  "checked_at": "2026-12-01T22:16:29+00:00",
   "rates": {
     "USD": {
-      "rate_uzs": 12017.7,
+      "rate_uzs": 12021.82,
       "nominal": 1,
-      "published_at": "28.11.2026"
+      "published_at": "02.12.2026"
     },
     "EUR": {
-      "rate_uzs": 13179.81,
+      "rate_uzs": 13127.83,
       "nominal": 1,
-      "published_at": "28.11.2026"
+      "published_at": "02.12.2026"
     },
     "RUB": {
-      "rate_uzs": 146.39,
+      "rate_uzs": 145.12,
       "nominal": 1,
-      "published_at": "28.11.2026"
+      "published_at": "02.12.2026"
     },
     "GBP": {
-      "rate_uzs": 15780.44,
+      "rate_uzs": 15714.92,
       "nominal": 1,
-      "published_at": "28.11.2026"
+      "published_at": "02.12.2026"
     },
     "KZT": {
-      "rate_uzs": 26.22,
+      "rate_uzs": 26.48,
       "nominal": 1,
-      "published_at": "28.11.2026"
+      "published_at": "02.12.2026"
     }
   }
 }
